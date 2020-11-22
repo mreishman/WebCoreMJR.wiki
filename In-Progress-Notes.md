@@ -6,7 +6,10 @@ X.X
 Bug Fixes
 <ul>
 <li>
-Added check around header image
+Added file check around header image
+</li>
+<li>
+Added file check around js / css files
 </li>
 </ul>
 </li>
