@@ -1,6 +1,39 @@
 <ul>
 <li>
-X.X
+0.2.1
+<ul>
+<li>
+Features
+<ul>
+<li>
+Added 'back to top button' Module. Loaded by default in header section in template files.
+</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Added file check around header image
+</li>
+<li>
+Added file check around js / css files
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
+<ul>
+<li>
+0.1.4
 <ul>
 <li>
 Bug Fixes
