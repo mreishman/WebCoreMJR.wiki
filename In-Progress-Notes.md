@@ -21,6 +21,9 @@ Added file check around header image
 <li>
 Added file check around js / css files
 </li>
+<li>
+Fixed three column layout second column config settings
+</li>
 </ul>
 </li>
 </ul>
@@ -43,6 +46,9 @@ Added file check around header image
 </li>
 <li>
 Added file check around js / css files
+</li>
+<li>
+Fixed three column layout second column config settings
 </li>
 </ul>
 </li>
