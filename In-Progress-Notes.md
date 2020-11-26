@@ -19,6 +19,9 @@ Bug Fixes
 Added file check around header image
 </li>
 <li>
+Added file check around favicon
+</li>
+<li>
 Added file check around js / css files
 </li>
 <li>
@@ -43,6 +46,9 @@ Bug Fixes
 <ul>
 <li>
 Added file check around header image
+</li>
+<li>
+Added file check around favicon
 </li>
 <li>
 Added file check around js / css files
