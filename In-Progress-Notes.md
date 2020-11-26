@@ -56,6 +56,9 @@ Added file check around js / css files
 <li>
 Fixed three column layout second column config settings
 </li>
+<li>
+Fail check on missing header or footer modules
+</li>
 </ul>
 </li>
 </ul>
