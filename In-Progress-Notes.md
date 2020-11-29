@@ -8,6 +8,9 @@ Bug Fixes
 <li>
 Added target to generateGallery config option
 </li>
+<li>
+Added missing back to top module to preset templates
+</li>
 </ul>
 </li>
 </ul>
